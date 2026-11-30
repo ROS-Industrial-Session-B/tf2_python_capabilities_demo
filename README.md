@@ -37,9 +37,12 @@ The UR5e, FR3 and Piper H cells start at the frame `world`; the GP50 cell starts
 Start `rviz2`, set the fixed frame to `world`, and add the **TF** and **RobotModel**
 (topic `/robot_description`) displays.
 
-## 2. Add frames by hand: the Frame Editor
+## 1. Add frames by hand: the Frame Editor
 
 See the [Frame Editor exercise](https://github.com/ROS-Industrial-Session-B/root_project_session_B/blob/main/exercices/01_tf_urdf/frame_editor.md).
+
+
+Add a frame `object_2` with parent `world`.
 
 ## 3. Add frames from Python
 
